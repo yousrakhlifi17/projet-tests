@@ -1,0 +1,17 @@
+
+# Environnement virtuel
+.venv/
+venv/
+
+# Cache Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Couverture des tests
+.coverage
+htmlcov/
+
+# Fichiers système
+.DS_Store
+Thumbs.db
